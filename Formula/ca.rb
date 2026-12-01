@@ -5,13 +5,13 @@
 class Ca < Formula
   desc "CloudAfrica command-line interface"
   homepage "https://github.com/CloudAfrica/cloudafrica-cli"
-  version "0.13.2"
+  version "0.14.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.13.2/cloudafrica-cli_0.13.2_darwin_amd64.tar.gz"
-      sha256 "ce88d23531358784f6dee637a99a6ecc1625026411b13e8defeb9411a292ba70"
+      url "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.14.0/cloudafrica-cli_0.14.0_darwin_amd64.tar.gz"
+      sha256 "9b9aff21ca2002e332858597caf3577165f479d836af4da71534151bdcaa9026"
 
       define_method(:install) do
         bin.install "ca"
@@ -19,8 +19,8 @@ class Ca < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.13.2/cloudafrica-cli_0.13.2_darwin_arm64.tar.gz"
-      sha256 "d6a6082cc22eb828f68b2f8e760fc81f2a6fb3e4c5d88206ff381e7002cae2f5"
+      url "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.14.0/cloudafrica-cli_0.14.0_darwin_arm64.tar.gz"
+      sha256 "8c3fe56ed10efea71d6822cbc6c0afa5f9d863f4492ee3b6d15a36f521346ea8"
 
       define_method(:install) do
         bin.install "ca"
@@ -31,16 +31,16 @@ class Ca < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.13.2/cloudafrica-cli_0.13.2_linux_amd64.tar.gz"
-      sha256 "1b2b47eeab032a6197c4694c3c92373ca9a76f1653f39fcb096b2bd4fd5b19b2"
+      url "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.14.0/cloudafrica-cli_0.14.0_linux_amd64.tar.gz"
+      sha256 "22eb79d7dd3b43666e1f690de74a70b93243bc4a72db92eb8dae6e81ec7ad517"
       define_method(:install) do
         bin.install "ca"
         bin.install_symlink "ca" => "cloudafrica"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.13.2/cloudafrica-cli_0.13.2_linux_arm64.tar.gz"
-      sha256 "bd14f43b29b32f34415f485d27b0549003dfe03e936e29b3dba300c9ec23f85a"
+      url "https://github.com/CloudAfrica/cloudafrica-cli/releases/download/v0.14.0/cloudafrica-cli_0.14.0_linux_arm64.tar.gz"
+      sha256 "a41b0911e1ea5ded15164c0e6038107dc009195a40e2d305a647c9da46c55cf1"
       define_method(:install) do
         bin.install "ca"
         bin.install_symlink "ca" => "cloudafrica"
